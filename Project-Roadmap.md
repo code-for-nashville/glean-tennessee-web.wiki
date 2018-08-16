@@ -8,14 +8,14 @@ We broke feature / enhancement ideas into three stages:
 
 
 # Immediate (2018)
-> Goal: "Keep it simple for farmers."
+> Goal: "Keep it simple for farmers!"
 
 We need to provide the following two forms.
 These forms let the farmer alert SoSA and provide basic information.
 An email will be sent to a SoSA admin who will follow up by phone for details.
 > Note: The form fields with an astericks are required. SoSA can gather the rest by phone.
 
-## Register Static Farmer Info
+## Farmer Registers
 The following fields must be available to register a new farmer
 - *name
 - *address
@@ -34,16 +34,17 @@ The following fields must be available to register a new farmer
 - additional notes
 
 # Medium-Term (2019)
-> Goal: Manage Volunteers
+> Goal: Make it easy for volunteers!
+
 Need analogous registration and donation forms for volunteers.
 
-## Volunteer Registration
+## Volunteer Registers
 - address
 - range (zip, county, distance from home that they are willing to travel)
 - waiver (already available @ EndHunger.org)
 - interested in becoming a volunteer supervisor (T/F)
 
-## Volunteer Supervisor Pickup
+## Volunteer Supervisor Plans Pickup
 - additional guests (allows for range such as 10-15?)
 - date / time
 - hours
