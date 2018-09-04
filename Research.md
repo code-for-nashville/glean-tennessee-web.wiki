@@ -4,7 +4,7 @@ This page purpose is to hold research sources and findings
 ## Web Links
 1. [Nashville Food Waste Initiative](https://www.nrdc.org/resources/nashville-food-waste-initiative)
      * [Wiki:Nashville Food Waste Initiative](https://github.com/code-for-nashville/glean-tennessee-web/wiki/Nashville-Food-Waste-Initiative)
-2. [Go Hungry 4 Hunger](https://www.gohungry4hunger.org/)
+2. ~~[Go Hungry 4 Hunger])~~ Link no longer works
      * [Wiki:Go Hungry 4 Hunger](https://github.com/code-for-nashville/glean-tennessee-web/wiki/Go-Hungry-4-Hunger)
 3. [Food Rescue](https://foodrescue.us/)
      * [Wiki: Food Rescue](https://github.com/code-for-nashville/glean-tennessee-web/wiki/Food-Rescue)
