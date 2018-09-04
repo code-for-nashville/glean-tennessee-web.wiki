@@ -14,6 +14,6 @@ This page purpose is to hold research sources and findings
      * [Wiki: Food Rescue](https://github.com/code-for-nashville/glean-tennessee-web/wiki/Food-Rescue)
 
 ### History and Direction
-From Emily Claire Lemmon: Hey guys, I have a request for anyone who is looking for a way to help out a bit on this project. There are three things Jeannie mentioned to me last time I talked to her as sort of inspirations for her approaching CfN. I'd love for us to do some digging into these things and figure out exactly what they are, how they relate, and what we can leverage from these things. 
+****From Emily Claire Lemmon****: Hey guys, I have a request for anyone who is looking for a way to help out a bit on this project. There are three things Jeannie mentioned to me last time I talked to her as sort of inspirations for her approaching CfN. I'd love for us to do some digging into these things and figure out exactly what they are, how they relate, and what we can leverage from these things. 
 If one of those three strikes your fancy and you want to start digging into the internet on it and making some notes, feel free! Let us know which one you're working on so we don't duplicate work.
 If you have trouble with the wiki stuff, just put your notes in a google doc for now and share it to me with a link in a message, and we can go from there (that way people working on the same topic can also share notes)!
