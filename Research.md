@@ -13,6 +13,7 @@ This page purpose is to hold research sources and findings
 5. [Food Rescue App for Android](https://play.google.com/store/apps/details?id=us.foodrescue.frus)
      * [Wiki: Food Rescue](https://github.com/code-for-nashville/glean-tennessee-web/wiki/Food-Rescue)
 6. [The Nashville Food Project](https://www.thenashvillefoodproject.org/)
+     * [Wiki: The Nashville Food Project](https://github.com/code-for-nashville/glean-tennessee-web/wiki/Nashville-Food-Project)
 
 ### History and Direction
 ****From Emily Claire Lemmon****: Hey guys, I have a request for anyone who is looking for a way to help out a bit on this project. There are three things Jeannie mentioned to me last time I talked to her as sort of inspirations for her approaching CfN. I'd love for us to do some digging into these things and figure out exactly what they are, how they relate, and what we can leverage from these things. 
