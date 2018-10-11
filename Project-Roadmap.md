@@ -1,5 +1,5 @@
 # Overview
-This Roadmap was initially planned at Code for Nashville's [National Day of Civic Hacking Open House (2018-08-11)](https://www.meetup.com/code-for-nashville/events/252778808/).
+This Roadmap was initially planned at Code for Nashville's [National Day of Civic Hacking Open House (2018-08-11)](https://www.meetup.com/code-for-nashville/events/252778808/) with our Community Partner, Jeannie, at the Society of Saint Andrew (SOSA): https://endhunger.org/tennessee/.
 
 We broke feature / enhancement ideas into three stages:
 - Immediate (2018)
